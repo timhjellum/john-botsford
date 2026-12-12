@@ -21,6 +21,7 @@ import '../sitemap.xml';
 import './images/hope-house-poster.jpg';
 import './images/john-botsford-headshot.jpg';
 import './images/john-botsford.jpg';
+import './images/john-botsford-hero.webp';
 import './images/john-navy.jpg';
 import './images/john-at-work.jpg';
 import './video/hope-house.mp4';
