@@ -4,7 +4,11 @@ const MiniCssExtractPlugin = require('mini-css-extract-plugin')
 
 const isProduction = process.env.NODE_ENV == 'production';
 
+
 const stylesHandler = isProduction ? MiniCssExtractPlugin.loader : 'style-loader';
+
+
+
 
 const config = {
 	entry: {
@@ -60,10 +64,17 @@ const config = {
                 }
             },
             {
-                test: /\.(png|jpe?g|gif|svg|webp|mp4|webm)(\?.*)?$/,
+                test: /\.(png|jpe?g|gif|svg|webp)(\?.*)?$/,
                 type: 'asset/resource',
                 generator: {
                     filename: 'images/[name][ext][query]',
+                }
+            },
+            {
+                test: /\.(mp4|webm)(\?.*)?$/,
+                type: 'asset/resource',
+                generator: {
+                    filename: 'video/[name][ext][query]',
                 }
             },
             {

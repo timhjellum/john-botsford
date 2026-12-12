@@ -1,13 +1,15 @@
 {
-  "name": "Food & Beverage - Case Study - Tim (Timber) Hjellum",
-  "short_name": "Food & Beverage",
+  "name": "John Botsford for Mayor of Covington",
+  "short_name": "Botsford 2027",
+  "description": "Navy veteran and eight-year City Councilman John Botsford for Mayor of Covington. Vote April 17, 2027.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#0f0d0c",
-  "theme_color": "#0f0d0c",
+  "background_color": "#fbf8f2",
+  "theme_color": "#13294b",
   "icons": [
     { "src": "/images/icon-192.png", "type": "image/png", "sizes": "192x192" },
-    { "src": "/images/icon-mask.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" },
-    { "src": "/images/icon-512.png", "type": "image/png", "sizes": "512x512" }
+    { "src": "/images/icon-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "/images/icon-mask.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
   ]
 }

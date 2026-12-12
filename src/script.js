@@ -1,20 +1,9 @@
 // style and .less imports
 import './style.css';
 // scripts
-import './scripts/scripts.js';
-import './scripts/skills.js';
-
-// page images (copied to dist/images; index.html points at images/...)
-import './images/boston-market__wireframe.webp';
-import './images/boston-market__final.webp';
-import './images/kitchen.webp'; // hero background
-// artifacts still to come: add each import here when its file lands in src/images
-// import './images/beat-understand.webp';
-// import './images/beat-simplify.webp';
-// import './images/beat-earn.webp';
-// import './images/old-chicago.webp';
-// import './images/rock-bottom.webp';
-// import './images/red-robin.webp';
+//import "./scripts/scripts.js";
+//import "./scripts/meetings-hero.js";
+//import "./scripts/skills.js";
 
 // meta images
 import './images/icon.svg';
@@ -28,4 +17,12 @@ import '../favicon.ico';
 import '../manifest.webmanifest';
 import '../robots.txt';
 import '../sitemap.xml';
-import '../skills.json'; // emitted to dist/ so skills.js can fetch it
+
+import './images/hope-house-poster.jpg';
+import './images/john-botsford-headshot.jpg';
+import './images/john-botsford.jpg';
+import './images/john-navy.jpg';
+import './images/john-at-work.jpg';
+import './video/hope-house.mp4';
+
+

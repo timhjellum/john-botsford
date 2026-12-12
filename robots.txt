@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://food-and-beverage-case-study.netlify.app/sitemap.xml
+Sitemap: https://john-botsford.netlify.app/sitemap.xml

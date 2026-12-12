@@ -1,25 +1,37 @@
-# Food & Beverage — Case Study
+# John Botsford for Mayor #
+[![Netlify Status](https://api.netlify.com/api/v1/badges/92226321-012b-4815-a415-72381615950e/deploy-status)](https://app.netlify.com/sites/john-botsford/deploys)
+<br><br><br>
+![John Botsford for Mayor](images/og-image.jpg)
 
-Combined case study for Boston Market, Old Chicago, Rock Bottom and Red Robin.
-
-## Run
-
-    npm install
-    npm run serve     # dev server
-    npm run build     # production build into dist/
-
-## Adding the artifacts
-
-Each placeholder in `index.html` is a `<div class="ph">` with a `PLACEHOLDER` comment above it
-naming the file it expects. To swap one in:
-
-1. Put the file in `src/images/` (e.g. `src/images/old-chicago.webp`).
-2. Uncomment its `import` line in `src/script.js` (this copies it into `dist/images/`).
-3. Replace the placeholder `<div class="ph" …>…</div>` with
-   `<img src="images/old-chicago.webp" width="…" height="…" alt="…" loading="lazy">`.
-   For the hero, use `<img class="hero__photo" src="images/hero.jpg" alt="…">`.
-
-## Deep links
-
-`#boston-market`, `#old-chicago`, `#rock-bottom` and `#red-robin` open that brand's tab,
-so the old case-study URLs can redirect to their chapter.
+Live site: https://john-botsford.netlify.app
+<br><br><br>
+<figure>
+<img src="/src/images/apple-touch-icon.png" alt="" />
+  <figcaption>apple-touch-icon.png (180x180) icon for Android devices</figcaption>
+</figure>
+<br><br><br>
+<figure>
+<img src="/src/images/icon-192.png" alt="" width="192" height="192" />
+  <figcaption>icon-192x192.png (512x512) icon for Android devices</figcaption>
+</figure>
+<br><br><br>
+<figure><img src="/src/images/icon-512.png" alt="" width="512" height="512" />
+    <figcaption>icon-512.png (512x512) icon for Android devices</figcaption>
+</figure>
+<br><br><br>
+<figure>
+<img src="/src/images/icon-mask.png" alt="" width="512" height="512" />
+  <figcaption>icon-mask.png (512x512) - mask is simulated</figcaption>
+</figure>
+<br>
+<br>
+<br>
+<figure>
+  <img src="/favicon.ico" alt="" width="32" height="32" />
+  <figcaption>favicon.ico</figcaption>
+</figure>
+<br><br><br>
+<figure><img src="/src/images/icon.svg" alt="" width="32" height="32" />
+  <figcaption>icon.svg (vector)</figcaption>
+</figure>
+<br><br><br>

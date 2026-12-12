@@ -16,8 +16,8 @@
     "workbox-webpack-plugin": "^7.0.0"
   },
   "version": "1.0.0",
-  "description": "Food & Beverage case study",
-  "name": "food-and-beverage",
+  "description": "John Botsford for Mayor of Covington 2027",
+  "name": "john-botsford",
   "scripts": {
     "build": "webpack --mode=production --node-env=production",
     "build:dev": "webpack --mode=development",
