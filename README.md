@@ -1,9 +1,9 @@
 # John Botsford for Mayor #
 [![Netlify Status](https://api.netlify.com/api/v1/badges/92226321-012b-4815-a415-72381615950e/deploy-status)](https://app.netlify.com/sites/john-botsford/deploys)
 <br><br><br>
-![John Botsford for Mayor](images/og-image.jpg)
-
-Live site: https://john-botsford.netlify.app
+![John Botsford for Mayor](/src/images/og-image.jpg)
+<br><br><br>
+## Live site: [https://john-botsford.netlify.app](https://john-botsford.netlify.app)
 <br><br><br>
 <figure>
 <img src="/src/images/apple-touch-icon.png" alt="" />
