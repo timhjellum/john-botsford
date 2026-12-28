@@ -363,8 +363,8 @@
         .way { border-radius: var(--radius); padding: 28px; border: 1px solid var(--line); background: #fff; }
         .way h3 { font-size: 22px; margin-bottom: 14px; }
         .way p { font-size: 15px; color: #444c5c; margin-bottom: 0; }
-        .qr-slot { aspect-ratio: 1; border: 2px dashed #c7bba2; border-radius: 10px; display: grid; place-items: center; text-align: center; background: var(--cream); color: var(--muted); font-size: 13px; margin-bottom: 16px; padding: 12px; }
-        .qr-slot strong { display: block; font-family: var(--serif); color: var(--navy); font-size: 18px; }
+        .qr-slot { aspect-ratio: 1; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; margin-bottom: 16px; }
+        .qr-slot img { width: 100%; height: 100%; }
         .check { font-family: "Courier New", ui-monospace, monospace; background: var(--cream); border-radius: 10px; padding: 18px; font-size: 14px; line-height: 1.6; color: var(--ink); margin: 0 0 14px; border-left: 4px solid var(--navy); }
         .check b { font-family: var(--sans); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 4px; }
         @media (max-width: 900px) { .donate-grid, .ways { grid-template-columns: 1fr; } .qr-slot { max-width: 240px; } }
@@ -787,8 +787,7 @@
                         <div class="way reveal">
                             <h3>Venmo</h3>
                             <div class="qr-slot">
-                                <!-- PLACEHOLDER: Venmo QR code image -->
-                                <div><strong>Venmo QR code</strong>Placeholder</div>
+                                <img src="images/venmo-qr-code.jpg" width="416" height="416" loading="lazy" alt="Venmo QR code for donating to John Botsford&rsquo;s campaign, @johnb4covington">
                             </div>
                             <p class="check"><b>Venmo account</b><a href="https://venmo.com/u/johnb4covington" rel="noopener">@johnb4covington</a></p>
                             <p>Please include your <strong>full name, address, and telephone number</strong> with Venmo donations.</p>
