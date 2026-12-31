@@ -31,6 +31,9 @@ const config = {
 		new HtmlWebpackPlugin({
 			template: 'googlecee6295620a8d037.html',
 			filename: 'googlecee6295620a8d037.html',
+			// Google Search Console verification: must be served byte-for-byte, no injected tags
+			inject: false,
+			minify: false,
 		}),
 	],
 	module: {
