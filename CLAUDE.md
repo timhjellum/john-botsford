@@ -134,5 +134,4 @@ When one of these changes, update **every** location, then search `index.html` t
 
 ## Still to be filled in
 
-- Venmo QR code image (`#donate`, marked `PLACEHOLDER`).
 - Facebook and Instagram URLs (`#contact`, marked `PLACEHOLDER`; currently `href="#"`).

@@ -25,6 +25,7 @@ import './images/john-botsford-podium-900.webp';
 import './images/john-botsford-podium-1600.webp';
 import './images/john-navy.jpg';
 import './images/john-at-work.jpg';
+import './images/venmo-qr-code.jpg';
 import './video/hope-house.mp4';
 
 
